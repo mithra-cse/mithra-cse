@@ -22,7 +22,7 @@
 - Software Development
 
 ## 📫 Contact
-📧 Email: mithrakamala7@gmail.com
+📧 Email: mithranatarajan7@gmail.com
 
 ---
 ⭐ Thanks for visiting my profile!
